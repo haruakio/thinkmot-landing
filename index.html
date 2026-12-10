@@ -5,23 +5,25 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="description" content="">
   <meta name="author" content="">
 
   <title>Thinkmot &#8211; シンクモ</title>
+  <link rel="icon" href="data:,">
 
   <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap/css/bootstrap.css" rel="stylesheet">
 
   <!-- Custom fonts for this template -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
   <link href='https://fonts.googleapis.com/css?family=Kaushan+Script' rel='stylesheet' type='text/css'>
   <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
   <link href='https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700' rel='stylesheet' type='text/css'>
 
   <!-- Custom styles for this template -->
-  <link href="css/agency.min.css" rel="stylesheet">
+  <link href="css/agency.css" rel="stylesheet">
 
 </head>
 
@@ -30,24 +32,24 @@
   <!-- Navigation -->
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
     <div class="container">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">Thinkmot</a>
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      <a class="navbar-brand" href="#page-top">Thinkmot</a>
+      <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
         Menu
-        <i class="fas fa-bars"></i>
+        <i class="menu-icon" aria-hidden="true"></i>
       </button>
       <div class="collapse navbar-collapse" id="navbarResponsive">
         <ul class="navbar-nav text-uppercase ml-auto">
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#services">事業内容</a>
+            <a class="nav-link" href="#services">事業内容</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#portfolio">事例</a>
+            <a class="nav-link" href="#portfolio">事例</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">お知らせ</a>
+            <a class="nav-link" href="#about">お知らせ</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#team">会社概要</a>
+            <a class="nav-link" href="#team">会社概要</a>
           </li>
         </ul>
       </div>
@@ -98,7 +100,7 @@
         <div class="col-md-12">
           <p>
               合同会社firmee様の法律事務所管理サービスの開発<br/>
-              <strong>法律事務所管理サービス firmee</strong>（ <a href="https://firmee.com/" rel="noopener" target="_blank">https://.firmee.com</a> ）<br><br/>
+              <strong>法律事務所管理サービス firmee</strong>（ <a href="https://firmee.com/" rel="noopener noreferrer" target="_blank">https://.firmee.com</a> ）<br><br/>
               株式会社ハーパーコリンズ・ジャパン様のデータ収集およびアナリティクスサービスの開発
           </p>
         </div>
@@ -120,7 +122,7 @@
         <div class="col-md-12">
             <dl class="information">
                 <dd>
-                      <strong>2017-09-01</strong><br>firmee様のクラウドサービス <a href="https://web.archive.org/web/20190628171810/https://www.firmee.com/" rel="noopener" target="_blank">https://www.firmee.com</a> がサービスインしました。
+                      <strong>2017-09-01</strong><br>firmee様のクラウドサービス <a href="https://web.archive.org/web/20190628171810/https://www.firmee.com/" rel="noopener noreferrer" target="_blank">https://www.firmee.com</a> がサービスインしました。
                     </dd>
                 </dl>
         </div>
@@ -162,19 +164,7 @@
     </div>
   </footer>
 
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Contact form JavaScript -->
-  <script src="js/jqBootstrapValidation.js"></script>
-  <script src="js/contact_me.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/agency.min.js"></script>
+  <script src="js/agency.js"></script>
 
 </body>
 
