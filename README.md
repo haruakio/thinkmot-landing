@@ -32,7 +32,7 @@ After downloading, simply edit the HTML and CSS files included with the template
 
 ### Advanced Usage
 
-After installation, run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `gulpfile.js` to see which tasks are included with the dev environment.
+Run `npm ci` to install the versions from `package-lock.json`. Then run `npm start` to open a preview in your default browser and reload it when template files change. See `gulpfile.js` for the available tasks.
 
 #### Gulp Tasks
 
@@ -42,7 +42,7 @@ After installation, run `npm install` and then run `npm start` which will open u
 - `gulp js` minifies the themes JS file
 - `gulp vendor` copies dependencies from node_modules to the vendor directory
 
-You must have npm installed globally in order to use this build environment.
+The build requires Node.js 20.19 or later and npm.
 
 ## Bugs and Issues
 

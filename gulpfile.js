@@ -10,7 +10,7 @@ const header = require("gulp-header");
 const merge = require("merge-stream");
 const plumber = require("gulp-plumber");
 const rename = require("gulp-rename");
-const sass = require("gulp-sass");
+const sass = require("gulp-sass")(require("sass"));
 const uglify = require("gulp-uglify");
 
 // Load package.json for banner
@@ -76,8 +76,8 @@ function css() {
     .src("./scss/**/*.scss")
     .pipe(plumber())
     .pipe(sass({
-      outputStyle: "expanded",
-      includePaths: "./node_modules",
+      style: "expanded",
+      loadPaths: ["./node_modules"],
     }))
     .on("error", sass.logError)
     .pipe(autoprefixer({
@@ -104,7 +104,7 @@ function js() {
       '!./js/contact_me.js',
       '!./js/jqBootstrapValidation.js'
     ])
-    .pipe(uglify())
+    .pipe(uglify({ module: false }))
     .pipe(header(banner, {
       pkg: pkg
     }))
